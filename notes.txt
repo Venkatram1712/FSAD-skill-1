@@ -1,2 +1,3 @@
 This is my Git version control lab.
 Learning how Git works.
+Bug fix applied.
